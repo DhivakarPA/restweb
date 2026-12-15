@@ -1,84 +1,70 @@
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-}
-
 body {
-  font-family: "Segoe UI", Arial, sans-serif;
-  color: #ffffff;
-  background: url("Screenshot 2026-11-30 195117.png") no-repeat center center / cover;
-  min-height: 100vh;
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-image: url("brand-bg.jpg");
+    background-size: cover;
+    background-position: center;
+    background-color: grey;
+    color: white;
+    min-height: 100vh;
 }
 
-.page-wrapper {
-  min-height: 100vh;
-  background: rgba(18, 12, 9, 0.58);
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
+.nav {
+    float: right;
+    background-color: white;
+    padding: 14px 28px;
+    margin: 24px 36px 0 0;
 }
 
-header {
-  display: flex;
-  justify-content: flex-end;
-  padding: 0 40px;
+.nav a {
+    color: black;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 13px;
+    margin: 0 14px;
 }
 
-nav {
-  background-color: #f4f7f8;
-  display: flex;
-  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.35);
+.nav a:hover {
+    color: goldenrod;
 }
 
-nav a {
-  color: #3b2314;
-  font-weight: 700;
-  font-size: 13px;
-  letter-spacing: 0.5px;
-  padding: 12px 24px;
-  text-decoration: none;
-  transition: background-color 0.2s ease;
+.contact-page {
+    padding: 70px 0 60px 48px;
 }
 
-nav a:hover {
-  background-color: #e8ded5;
+.contact-page h1 {
+    margin: 0 0 28px 0;
+    font-size: 52px;
+    color: wheat;
 }
 
-.contact-section {
-  padding: 10px 45px 40px;
+.box {
+    margin-bottom: 24px;
 }
 
-.page-heading {
-  font-size: 62px;
-  font-weight: 900;
-  color: #f6c98e;
-  letter-spacing: 2px;
-  text-shadow: 2px 3px 6px rgba(0, 0, 0, 0.75);
-  margin-bottom: 36px;
+.box h2 {
+    margin: 0 0 8px 0;
+    font-size: 22px;
 }
 
-.contact-block {
-  margin-bottom: 28px;
-}
-
-.contact-block h2 {
-  font-size: 26px;
-  font-weight: 700;
-  margin-bottom: 10px;
-  text-shadow: 1px 2px 4px rgba(0, 0, 0, 0.8);
-}
-
-.contact-block p {
-  font-size: 15px;
-  line-height: 1.45;
-  text-shadow: 1px 2px 4px rgba(0, 0, 0, 0.85);
+.box p {
+    margin: 2px 0;
+    font-size: 15px;
+    line-height: 1.5;
 }
 
 footer {
-  text-align: center;
-  font-size: 12px;
-  color: #111111;
-  background-color: rgba(255, 255, 255, 0.72);
-  padding: 4px 10px;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background-color: gainsboro;
+    color: black;
+    text-align: center;
+    padding: 6px 0;
+    font-size: 12px;
+}
+
+footer p {
+    margin: 0;
 }
